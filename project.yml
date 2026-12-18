@@ -1,0 +1,23 @@
+name: KADgram
+options:
+  bundleIdPrefix: com.kadgram
+  deploymentTarget:
+    iOS: "15.0"
+targets:
+  KADgram:
+    type: application
+    platform: iOS
+    sources:
+      - KADgram
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.kadgram.app
+        INFOPLIST_FILE: KADgram/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        CODE_SIGNING_ALLOWED: NO
+        CODE_SIGNING_REQUIRED: NO
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SWIFT_VERSION: "5.0"
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        GENERATE_INFOPLIST_FILE: NO
