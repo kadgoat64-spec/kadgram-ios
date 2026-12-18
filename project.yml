@@ -11,9 +11,11 @@ targets:
       - path: KADgram/KADgramApp.swift
       - path: KADgram/ContentView.swift
       - path: KADgram/WebView.swift
-    resources:
+      # Resources: app icon + high-res assets in the iOS bundle
       - path: KADgram/Assets.xcassets
+        buildPhase: resources
       - path: KADgram/bg1.png
+        buildPhase: resources
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.kadgram.app
