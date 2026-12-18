@@ -8,7 +8,12 @@ targets:
     type: application
     platform: iOS
     sources:
-      - KADgram
+      - path: KADgram/KADgramApp.swift
+      - path: KADgram/ContentView.swift
+      - path: KADgram/WebView.swift
+    resources:
+      - path: KADgram/Assets.xcassets
+      - path: KADgram/bg1.png
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.kadgram.app
