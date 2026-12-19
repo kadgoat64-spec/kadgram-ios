@@ -12,6 +12,34 @@ targets:
       - path: KADgram
     info:
       path: KADgram/Info.plist
+      properties:
+        CFBundleDevelopmentRegion: "$(DEVELOPMENT_LANGUAGE)"
+        CFBundleDisplayName: KADgram
+        CFBundleExecutable: "$(EXECUTABLE_NAME)"
+        CFBundleIdentifier: "$(PRODUCT_BUNDLE_IDENTIFIER)"
+        CFBundleInfoDictionaryVersion: "6.0"
+        CFBundleName: "$(PRODUCT_NAME)"
+        CFBundlePackageType: "$(PRODUCT_BUNDLE_PACKAGE_TYPE)"
+        CFBundleShortVersionString: "2.1.0"
+        CFBundleVersion: "2"
+        LSRequiresIPhoneOS: true
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        UILaunchStoryboardName: ""
+        UIRequiredDeviceCapabilities:
+          - arm64
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        UIBackgroundModes:
+          - voip
+          - audio
+          - remote-notification
+        NSCameraUsageDescription: "يحتاج KADgram إلى الكاميرا لمكالمات الفيديو وإرسال الصور. KADgram needs camera access for video calls and sending photos."
+        NSMicrophoneUsageDescription: "يحتاج KADgram إلى الميكروفون للمكالمات الصوتية والرسائل الصوتية. KADgram needs microphone access for voice calls and voice messages."
+        NSPhotoLibraryUsageDescription: "يحتاج KADgram إلى مكتبة الصور حتى ترسل الصور. KADgram needs photo library access so you can send photos."
+        NSPhotoLibraryAddUsageDescription: "يحتاج KADgram إلى إذن لحفظ الصور التي تستلمها. KADgram needs permission to save photos you receive."
     entitlements:
       path: KADgram/KADgram.entitlements
     settings:
