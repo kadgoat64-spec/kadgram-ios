@@ -7,24 +7,21 @@ targets:
   KADgram:
     type: application
     platform: iOS
+    deploymentTarget: "15.0"
     sources:
-      - path: KADgram/KADgramApp.swift
-      - path: KADgram/ContentView.swift
-      - path: KADgram/WebView.swift
-      # Resources: app icon + high-res assets in the iOS bundle
-      - path: KADgram/Assets.xcassets
-        buildPhase: resources
-      - path: KADgram/bg1.png
-        buildPhase: resources
+      - path: KADgram
+    info:
+      path: KADgram/Info.plist
+    entitlements:
+      path: KADgram/KADgram.entitlements
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.kadgram.app
-        INFOPLIST_FILE: KADgram/Info.plist
-        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
-        CODE_SIGNING_ALLOWED: NO
-        CODE_SIGNING_REQUIRED: NO
-        TARGETED_DEVICE_FAMILY: "1,2"
-        SWIFT_VERSION: "5.0"
-        MARKETING_VERSION: "2.0"
+        MARKETING_VERSION: "2.1.0"
         CURRENT_PROJECT_VERSION: "2"
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1,2"
         GENERATE_INFOPLIST_FILE: NO
+        INFOPLIST_FILE: KADgram/Info.plist
+        CODE_SIGN_ENTITLEMENTS: KADgram/KADgram.entitlements
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
